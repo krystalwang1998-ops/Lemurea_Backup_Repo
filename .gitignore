@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+auth.json
+.DS_Store
+node_modules/
+tmp/
+output/qa*/
